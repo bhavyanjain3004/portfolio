@@ -23,6 +23,13 @@ export function Projects() {
       tech: ["Next.js", "Prisma", "NeonDB", "Clerk"],
       github: "https://github.com/bhavyanjain3004",
     },
+    {
+      id: 4,
+      title: "Photobooth",
+      description: "An interactive web-based photobooth that lets users capture or upload photos, decorate them with stickers, and download a themed photostrip.",
+      tech: ["HTML", "CSS", "JavaScript"],
+      github: "https://photoboothgithubio.vercel.app",
+    },
   ]
 
   return (
