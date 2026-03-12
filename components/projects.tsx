@@ -56,7 +56,7 @@ export function Projects() {
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 px-6 py-3 bg-card text-foreground rounded-full font-semibold hover:shadow-lg transition transform hover:scale-105"
                 >
-                  <span>→</span> View 
+                  <span>→</span> View on GitHub
                 </a>
               </div>
             </div>
